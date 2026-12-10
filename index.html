@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Find detailing, tire, oil, brake and other car services near you — at your place or at the shop." />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231f6feb'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'>AC</text></svg>" />
+    <title>AutoCrew</title>
+    <script>
+      // Apply saved theme before first paint to avoid a light/dark flash.
+      try {
+        var p = JSON.parse(localStorage.getItem('autocrew.prefs') || '{}');
+        var t = p.theme || 'system';
+        var dark = t === 'dark' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="./assets/index-Clsd3hz6.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Cm4SgNCh.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
